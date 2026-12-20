@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Profile Page</title>
+    <!-- Link external stylesheet instead of using inline styles or <style> -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="top" class="site-header">
+      <h1>Bikalpa Wagle</h1>
+      <p class="subtitle">Computer Engineer | Web Development in Progress</p>
+
+      <!-- Flex container for centered navigation links -->
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#interests">Interests</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section id="about" class="card">
+        <h2>About Me</h2>
+        <img src="images/profile.jpg" alt="Profile Picture" class="profile-img" />
+        <p>
+          I am a Computer Engineering student, with a strong interest in technology and software development.
+          I enjoy exploring new technologies and working on my projects that help me improve my technical skills.
+          My current focus includes learning web development. Outside academics, I enjoy sports and travelling.
+          My goal is to be a skilled computer engineer, build meaningful projects and continously improve my technical
+          and communication skills.
+        </p>
+        <p>
+          Here is the website from which I am currently learning web development. You can go and check it out
+          Visit: <a href="https://www.w3schools.com" target="_blank">W3Schools</a>
+        </p>
+      </section>
+
+      <section id="education" class="card">
+        <h2>Education</h2>
+
+        <table class="edu-table">
+          <tr>
+            <th>Level</th>
+            <th>Institution</th>
+            <th>Years</th>
+          </tr>
+          <tr>
+            <td>Bachelors (ongoing)</td>
+            <td>Advanced College of Engineering and Management</td>
+            <td>2081-Present</td>
+          </tr>
+          <tr>
+            <td>SLC/+2 Science</td>
+            <td>Kathmandu Model College(KMC),Bagbazar</td>
+            <td>2079-2081</td>
+          </tr>
+          <tr>
+            <td>SEE</td>
+            <td>Learning Realm International(L.R.I) School</td>
+            <td>2079</td>
+          </tr>
+        </table>
+      </section>
+
+      <section id="interests" class="card">
+        <h2>Interests and Goals</h2>
+
+        <!-- Parent flex wrapper for side-by-side columns on wide screens -->
+        <div class="lists-row">
+          <div class="list-box">
+            <h3>Hobbies</h3>
+            <ul>
+              <li>Sports</li>
+              <li>Travelling</li>
+              <li>Learning about new Technology</li>
+            </ul>
+          </div>
+
+          <div class="list-box">
+            <h3>Goals in Mind</h3>
+            <ol>
+              <li>Build my own portfolio website</li>
+              <li>Learn Python and data science related projects</li>
+              <li>Develop proper communication and leadership skils</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact Me</h2>
+
+        <form action="#" method="post" class="contact-form">
+          <p>
+            <label for="fname">Full Name:</label>
+            <input type="text" id="fname" name="fname" class="field" required />
+          </p>
+          <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" class="field" required />
+          </p>
+          <p>
+            <label for="phone">Phone (10 digits):</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              class="field"
+              pattern="[0-9]{10}"
+              placeholder="10 digits required"
+              required
+            />
+          </p>
+          <p>
+            <fieldset>
+              <legend>Gender</legend>
+              <input type="radio" id="male" name="gender" value="male" />
+              <label for="male">Male</label>
+
+              <input type="radio" id="female" name="gender" value="female" />
+              <label for="female">Female</label>
+
+              <input type="radio" id="others" name="gender" value="others" />
+              <label for="others">Others</label>
+            </fieldset>
+          </p>
+          <p>
+            <label for="program">Program</label>
+            <select id="program" name="program" class="field" required>
+              <option value="">--Select--</option>
+              <option value="Computer">Computer Engineering</option>
+              <option value="Electronics">Electronics Engineering</option>
+              <option value="Civil">Civil Engineering</option>
+            </select>
+          </p>
+          <p>
+            <fieldset>
+              <legend>Interests</legend>
+              <input type="checkbox" id="web" name="web" />
+              <label for="web">Web Development</label>
+
+              <input type="checkbox" id="AI/ML" name="AI/ML" />
+              <label for="AI/ML">AI/ML</label>
+
+              <input type="checkbox" id="cybersecurity" name="cybersecurity" />
+              <label for="cybersecurity">Cybersecurity</label>
+
+              <input type="checkbox" id="graphics-des" name="graphics-des" />
+              <label for="graphics-des">Graphics Design</label>
+            </fieldset>
+          </p>
+          <p>
+            <label for="msg">Message:</label><br />
+            <textarea id="msg" name="msg" rows="5" cols="50" class="field"></textarea>
+          </p>
+          <button type="submit" class="btn-submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Bikalpa Wagle | <a href="#top">Go back to top</a></p>
+    </footer>
+  </body>
+</html>
