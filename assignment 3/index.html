@@ -1,0 +1,86 @@
+<!-- HTML code block -->
+<!DOCTYPE html>
+<html lang="en">
+<!-- Document head: links stylesheet and configures responsive viewport -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Favourite Places</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header banner: single h1, tagline, and anchor navigation -->
+  <header class="site-header">
+    <h1>My Favourite Places</h1>
+    <p class="tagline">Six places in Nepal I would love to visit again</p>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Main content: About section and 6-card Gallery section -->
+  <main class="container">
+    <!-- About section -->
+    <section id="about" class="about-section">
+      <h2>About this page</h2>
+      <p>This page is a small photo gallery. It rearranges itself to fit phones, tablets and laptops.</p>
+    </section>
+
+    <!-- Gallery section: parent container for CSS Grid layout -->
+    <section id="gallery" class="gallery-section">
+      <h2>Gallery</h2>
+      <!-- Grid container: single wrapper div holding all six article cards -->
+      <div class="gallery-grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <img src="images/pokhara.jpg" alt="Pokhara lakeside view with mountains">
+          <h3>Pokhara</h3>
+          <p>A lakeside city with views of the Annapurna range.</p>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <img src="images/bandipur.jpg" alt="Bandipur hill town with traditional houses">
+          <h3>Bandipur</h3>
+          <p>A hill town with old Newari houses.</p>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <img src="images/nagarkot.jpg" alt="Nagarkot sunrise over hills">
+          <h3>Nagarkot</h3>
+          <p>A hill known for its sunrise views.</p>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card">
+          <img src="./images/patan.jpg" alt="Patan Durbar Square historic architecture">
+          <h3>Patan Durbar Square</h3>
+          <p>A historic square in Lalitpur.</p>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="card">
+          <img src="./images/chitwan.jpg" alt="Chitwan National Park landscape and wildlife">
+          <h3>Chitwan</h3>
+          <p>A national park known for its wildlife.</p>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="card">
+          <img src="images/lumbini.jpg" alt="Lumbini sacred site">
+          <h3>Lumbini</h3>
+          <p>The birthplace of Lord Buddha.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: contact target for #contact link -->
+  <footer id="contact" class="site-footer">
+    <p>Contact: student@example.com</p>
+  </footer>
+</body>
+</html>
